@@ -1,0 +1,33 @@
+# Lab Journal
+
+Worked solutions and technical notes from web application security labs — with an emphasis on **why an exploit chain works**, not just the keystrokes that solve it.
+
+Most lab writeups are step lists that get you to a "Solved" banner. These aim to leave you able to reconstruct the attack from first principles against a target that isn't the lab.
+
+## Contents
+
+### PortSwigger Web Security Academy
+
+| Lab | Topic | Notes |
+|---|---|---|
+| [0.CL request smuggling](./portswigger/0cl-request-smuggling.md) | HTTP desync, double-desync chain | Turbo Intruder walkthrough |
+| [Early-response gadgets](./portswigger/gadgets-for-desync.md) | Desync primitives | Companion concept piece — read alongside the lab above |
+
+## Conventions
+
+- Lab hostnames are always redacted to `<LAB-HOST>`. No live instance identifiers are committed.
+- Each entry states its **objective**, the **primitive** being abused, and the **reason** the primitive exists — in that order.
+- Exploit scripts are included verbatim and annotated. Where a line looks like a typo but is load-bearing, it is called out explicitly.
+- New entries start from [`_template/lab-writeup-template.md`](./_template/lab-writeup-template.md).
+
+## Scope and intended use
+
+Everything here targets **deliberately vulnerable training environments** that explicitly permit publication of solutions — primarily the PortSwigger Web Security Academy.
+
+Nothing in this repository is written against, or intended for use against, systems the reader does not own or hold written authorization to test. The techniques are documented because understanding them is how you defend against them.
+
+## License
+
+Prose and technical notes are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code and exploit snippets are MIT. See [LICENSE](./LICENSE).
+
+Third-party research is cited inline and remains the property of its authors.
