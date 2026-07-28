@@ -1,0 +1,8 @@
+# Security writing is full of words a general dictionary rejects.
+# Add here rather than disabling the check.
+
+[default.extend-words]
+# Deliberate: HTTP desync terminology
+CL = "CL"
+desync = "desync"
+smuggler = "smuggler"
