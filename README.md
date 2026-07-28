@@ -10,10 +10,10 @@ Most lab writeups are step lists that get you to a "Solved" banner. These aim to
 
 | Lab | Topic | Tools |
 |---|---|---|
-| [0.CL request smuggling](./portswigger/0cl-request-smuggling.md) | HTTP desync, double-desync chain | `Burp Suite Pro` `Turbo Intruder` |
+| [0.CL request smuggling](./portswigger/0cl-request-smuggling.md) | HTTP desync, double-desync chain | `Burp Suite` `Turbo Intruder` |
 
-Turbo Intruder ships with Burp Suite Professional. Labs tagged with it cannot be
-reproduced as written on Community Edition.
+> [Turbo Intruder](https://github.com/portswigger/turbo-intruder) is a Burp extension,
+installed from the [BApp Store](https://portswigger.net/bappstore) under the Extensions tab.
 
 ## Conventions
 
