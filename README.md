@@ -8,15 +8,19 @@ Most lab writeups are step lists that get you to a "Solved" banner. These aim to
 
 ### PortSwigger Web Security Academy
 
-| Lab | Topic | Notes |
+| Lab | Topic | Tools |
 |---|---|---|
-| [0.CL request smuggling](./portswigger/0cl-request-smuggling.md) | HTTP desync, double-desync chain | Turbo Intruder walkthrough |
-| [Early-response gadgets](./portswigger/gadgets-for-desync.md) | Desync primitives | Companion concept piece; read alongside the lab above |
+| [0.CL request smuggling](./portswigger/0cl-request-smuggling.md) | HTTP desync, double-desync chain | `Burp Suite Pro` `Turbo Intruder` |
+
+Turbo Intruder ships with Burp Suite Professional. Labs tagged with it cannot be
+reproduced as written on Community Edition.
 
 ## Conventions
 
 - Lab hostnames are always redacted to `<LAB-HOST>`. No live instance identifiers are committed.
 - Each entry states its **objective**, the **primitive** being abused, and the **reason** the primitive exists, in that order.
+- Companion concept pieces live beside the walkthrough that needs them and are
+  linked from within it, not indexed here. The index lists labs.
 - Exploit scripts are included verbatim and annotated. Where a line looks like a typo but is load-bearing, it is called out explicitly.
 
 ## Scope and intended use
