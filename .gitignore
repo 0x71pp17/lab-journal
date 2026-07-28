@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Burp Suite project state; may contain live hosts and captured traffic
+*.burp
+*.burpstate
+*.burpproj
+
+# Raw working notes, not for publication
+scratch/
+drafts/
+*.local.md
+
+# Credentials / keys; should never be here, but fail closed
+.env
+.env.*
+*.pem
+*.key
