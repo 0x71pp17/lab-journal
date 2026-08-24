@@ -1,6 +1,7 @@
 # 0.CL Request Smuggling
 
 **Lab:** [0.CL request smuggling](https://portswigger.net/web-security/request-smuggling/advanced/lab-request-smuggling-0cl-request-smuggling) (PortSwigger Web Security Academy)
+
 **Tooling:** Burp Suite, [Turbo Intruder](https://github.com/portswigger/turbo-intruder) (BApp Store extension)
 
 ---
